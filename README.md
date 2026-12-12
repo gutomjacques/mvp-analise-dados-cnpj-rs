@@ -47,7 +47,7 @@ Os resultados descrevem associações, não causas. As limitações estão nas s
 
 Os dados são lidos pela URL *raw* deste repositório, sem credenciais. A execução completa leva poucos minutos. A semente das operações aleatórias é fixa (`SEMENTE = 42`).
 
-**Ambiente testado:** Python 3.13, pandas 2.2.3, numpy 2.4, matplotlib 3.10.0, seaborn 0.13.2, scikit-learn 1.6.1. São as bibliotecas padrão do Colab, e nenhuma instalação adicional é necessária. As versões são impressas na seção 3 do notebook.
+**Ambiente testado:** Python 3.13, pandas 2.2.3, numpy 2.4, matplotlib 3.10.0, scikit-learn 1.6.1. São as bibliotecas padrão do Colab, e nenhuma instalação adicional é necessária. As versões são impressas na seção 3 do notebook.
 
 ## Fontes
 
